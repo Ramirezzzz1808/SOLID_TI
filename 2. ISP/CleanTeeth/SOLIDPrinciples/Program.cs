@@ -71,5 +71,5 @@ internal class Program
         appointmentService.Schedule(appointment, patientEmail, patient);//NUEVO
 
         Console.ReadLine();
-    }
+    } 
 }

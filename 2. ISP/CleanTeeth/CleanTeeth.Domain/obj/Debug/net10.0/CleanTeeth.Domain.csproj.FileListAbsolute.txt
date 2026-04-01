@@ -106,3 +106,15 @@ E:\Tecnologias Desarrollo Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\D
 E:\Tecnologias Desarrollo Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\refint\CleanTeeth.Domain.dll
 E:\Tecnologias Desarrollo Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.pdb
 E:\Tecnologias Desarrollo Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\ref\CleanTeeth.Domain.dll
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\bin\Debug\net10.0\CleanTeeth.Domain.deps.json
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\bin\Debug\net10.0\CleanTeeth.Domain.dll
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\bin\Debug\net10.0\CleanTeeth.Domain.pdb
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.AssemblyInfoInputs.cache
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.AssemblyInfo.cs
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.csproj.CoreCompileInputs.cache
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.sourcelink.json
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.dll
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\refint\CleanTeeth.Domain.dll
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\CleanTeeth.Domain.pdb
+C:\Users\wilson.pico\Desktop\Web\SOLID-TI\2. ISP\CleanTeeth\CleanTeeth.Domain\obj\Debug\net10.0\ref\CleanTeeth.Domain.dll

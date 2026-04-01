@@ -27,23 +27,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\FISEI-LB6\\.nuget\\packages\\": {},
+    "C:\\Users\\wilson.pico\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\Tecnologias Desarrollo Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\SOLIDPrinciples.csproj",
+      "projectUniqueName": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\SOLIDPrinciples.csproj",
       "projectName": "SOLIDPrinciples",
-      "projectPath": "E:\\Tecnologias Desarrollo Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\SOLIDPrinciples.csproj",
-      "packagesPath": "C:\\Users\\FISEI-LB6\\.nuget\\packages\\",
-      "outputPath": "E:\\Tecnologias Desarrollo Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\obj\\",
+      "projectPath": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\SOLIDPrinciples.csproj",
+      "packagesPath": "C:\\Users\\wilson.pico\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\2. ISP\\CleanTeeth\\SOLIDPrinciples\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\FISEI-LB6\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\wilson.pico\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -58,8 +58,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "E:\\Tecnologias Desarrollo Web\\SOLID-TI\\2. ISP\\CleanTeeth\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj": {
-              "projectPath": "E:\\Tecnologias Desarrollo Web\\SOLID-TI\\2. ISP\\CleanTeeth\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj"
+            "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\2. ISP\\CleanTeeth\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj": {
+              "projectPath": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\2. ISP\\CleanTeeth\\CleanTeeth.Domain\\CleanTeeth.Domain.csproj"
             }
           }
         }
@@ -74,7 +74,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net10.0": {
@@ -95,7 +95,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

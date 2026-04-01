@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\valueobjects\\timeinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\valueobjects\\timeinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\entities\\dentist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\entities\\dentist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\enums\\appointmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\enums\\appointmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\valueobjects\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\valueobjects\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\valueobjects\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\valueobjects\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|c:\\users\\wilson.pico\\desktop\\web\\solid-ti\\practica\\practica\\1.srp\\cleanteeth\\cleanteeth.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB1254BF-F34B-A07C-DC88-ACF800C813A3}|CleanTeeth.Domain\\CleanTeeth.Domain.csproj|solutionrelative:cleanteeth.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Address.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\ValueObjects\\Address.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Address.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\ValueObjects\\Address.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:23:17.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\ValueObjects\\PhoneNumber.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\PhoneNumber.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\ValueObjects\\PhoneNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:22:13.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentType.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Enums\\AppointmentType.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\Enums\\AppointmentType.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Enums\\AppointmentType.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\Enums\\AppointmentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:17:14.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dentist.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Entities\\Dentist.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\Entities\\Dentist.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Entities\\Dentist.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\Entities\\Dentist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:16:52.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Specialty.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\ValueObjects\\Specialty.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Specialty.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\ValueObjects\\Specialty.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:16:09.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TimeInterval.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\TimeInterval.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\ValueObjects\\TimeInterval.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\TimeInterval.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\ValueObjects\\TimeInterval.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:14:16.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\Entities\\Appointment.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\Entities\\Appointment.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\Entities\\Appointment.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAawCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T17:15:57.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\SOLIDPrinciples\\Program.cs",
+              "RelativeDocumentMoniker": "SOLIDPrinciples\\Program.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\SOLIDPrinciples\\Program.cs",
+              "RelativeToolTip": "SOLIDPrinciples\\Program.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAKQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:37:13.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Domain\\ValueObjects\\Email.cs",
+              "ToolTip": "C:\\Users\\wilson.pico\\Desktop\\Web\\SOLID-TI\\Practica\\Practica\\1.SRP\\CleanTeeth\\CleanTeeth.Domain\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "CleanTeeth.Domain\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:49:32.796Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
